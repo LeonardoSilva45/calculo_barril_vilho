@@ -1,0 +1,12 @@
+body{
+    background-color: cornflowerblue;
+    font-size: 1.5rem;
+    color: white;
+    text-align: center;
+}
+button,input{
+    color: white;
+    background-color: black;
+    border-radius: 4px;
+    font-size: 1.2rem;
+}

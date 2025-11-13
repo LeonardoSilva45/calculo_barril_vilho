@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stayle.css">
+  <script src="./recuperação.js"defer></script>
+    <title>Calculo para Barril e Garrafa</title>
+</head>
+<body>
+    <h1>Escolha Barril ou Garrafa</h1>
+
+    <label for="opcao">Escolha a sua opcão de calculo</label>
+    <select  id="opcao">
+         <option value="Barril">Barril</option>
+        <option value="Garrafa">Garrafa</option>
+
+        
+    </select>
+    <h2>Barril</h2>
+    <label for="altura">Altura do Barril</label>
+    <input type="text"  id="altura"><br>
+    <label for="diametroMaior">diametro Maior do Barril</label>
+    <input type="text"  id="diametroMaior"><br>
+    <label for="diametroMenor">diametro Menor do Barril</label>
+    <input type="text"  id="diametroMenor"> <br>
+    <h2>Garrafa</h2>
+    <label for="hcil">Altura da Garrafa</label>
+    <input type="text" id="hcil"><br>
+    <label for="raio">Raio da Garrafa</label>
+    <input type="text" id="raio"><br>
+    <button onclick="principal()">Calcular</button>
+    <div id="resposta"></div>
+</body>
+</html>
